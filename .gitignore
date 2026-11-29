@@ -1,0 +1,7 @@
+# Nunca subir secretos ni archivos de trabajo
+.env
+.env.*
+*.key
+.DS_Store
+fuentes/
+borradores/
