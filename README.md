@@ -67,9 +67,9 @@ Para regresar a una versión anterior: revertir el commit en GitHub (guía, secc
 - Fecha de compra / renovación:
 - Costo inicial / renovación / IVA:
 - Correo administrador (sin contraseña): tonaleslab@gmail.com
-- Organización GitHub: tonaleslab · Repositorio:
-- Hosting y plan: Netlify (gratis)
-- URL pública:
+- Organización GitHub: tonaleslab · Repositorio: tonaleslab/tonaleslab-web (público: Netlify gratis no publica repos privados de organizaciones)
+- Hosting y plan: Netlify (gratis), proyecto `tonaleslab`, equipo Tonales Lab. Protección de visitantes desactivada para que la página sea pública.
+- URL pública: https://tonaleslab.netlify.app (temporal, hasta conectar tonaleslab.com)
 - Registros DNS configurados:
 - Estado de HTTPS:
 - Responsable de mantenimiento:
