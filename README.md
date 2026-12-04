@@ -27,7 +27,8 @@ Aquí solo está lo que cambia para Tonales. Para el detalle de cada paso, usen 
 - [x] **Logo:** versión D ("es" en terracota) en encabezado, pie, pestaña e imagen para compartir. Originales en `Agencia IA/tonales-logo/`.
 - [ ] **Dominio:** la página usa `https://tonaleslab.com/` en 3 lugares de `index.html` (`canonical`, `og:url` y `og:image`). Si compran solo el `.mx`, cambiarlo ahí.
 - [ ] **Caso Cirianes:** confirmar que el texto de la sección "Ya trabaja en un negocio real" describe bien lo que hace el agente.
-- [ ] **Aviso de privacidad:** llenar los `[corchetes]` y pedir que un especialista lo revise.
+- [x] **Aviso de privacidad:** datos llenados el 3/12/2026 (responsables Sherlyn Claudio y Eduardo Blanco).
+- [ ] **Aviso de privacidad:** pedir que un especialista lo revise.
 - [ ] **Redes:** crear @tonaleslab en Instagram, Facebook y TikTok; los enlaces del pie ya apuntan ahí.
 - [ ] Revisar textos y probar todos los botones en el celular.
 
@@ -64,13 +65,13 @@ Para regresar a una versión anterior: revertir el commit en GitHub (guía, secc
 ## Ficha de entrega (llenar al publicar)
 
 - Dominio: tonaleslab.com · Registrador: NEUBOX
-- Fecha de compra / renovación:
-- Costo inicial / renovación / IVA:
+- Fecha de compra / renovación: 29/11/2026 · vence 29/11/2027 (renovación automática apagada: no hay tarjeta guardada)
+- Costo inicial / renovación / IVA: $199.90 MXN el primer año · $269.90 MXN al año después · pagado con PayPal
 - Correo administrador (sin contraseña): tonaleslab@gmail.com
 - Organización GitHub: tonaleslab · Repositorio: tonaleslab/tonaleslab-web (público: Netlify gratis no publica repos privados de organizaciones)
 - Hosting y plan: Netlify (gratis), proyecto `tonaleslab`, equipo Tonales Lab. Protección de visitantes desactivada para que la página sea pública.
-- URL pública: https://tonaleslab.netlify.app (temporal, hasta conectar tonaleslab.com)
-- Registros DNS configurados:
-- Estado de HTTPS:
+- URL pública: https://tonaleslab.com (también https://tonaleslab.netlify.app)
+- Registros DNS configurados: A `@` → 75.2.60.5 · CNAME `www` → tonaleslab.netlify.app (MX, mail, ftp y NS sin cambios).
+- Estado de HTTPS: activo en tonaleslab.com y www.tonaleslab.com desde 30/11/2026 (Let's Encrypt, se renueva solo), Force HTTPS activado. `www` redirige al dominio principal.
 - Responsable de mantenimiento:
-- Fecha de publicación:
+- Fecha de publicación: 29/11/2026 en netlify.app · 30/11/2026 en tonaleslab.com con HTTPS
