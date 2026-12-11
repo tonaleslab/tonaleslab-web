@@ -75,3 +75,9 @@ Para regresar a una versión anterior: revertir el commit en GitHub (guía, secc
 - Estado de HTTPS: activo en tonaleslab.com y www.tonaleslab.com desde 30/11/2026 (Let's Encrypt, se renueva solo), Force HTTPS activado. `www` redirige al dominio principal.
 - Responsable de mantenimiento:
 - Fecha de publicación: 29/11/2026 en netlify.app · 30/11/2026 en tonaleslab.com con HTTPS
+
+## Rama de rediseño (desde el 11/12/2026)
+
+- Los cambios del rediseño se trabajan en la rama `rediseno`, no en `main`.
+- Netlify publica cada versión de esta rama en una dirección de prueba (Deploy Preview) que no afecta a tonaleslab.com y no gasta créditos.
+- Cuando el rediseño esté aprobado, se une `rediseno` a `main` y Netlify lo publica en tonaleslab.com en una sola publicación (15 créditos).
